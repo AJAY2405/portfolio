@@ -137,7 +137,7 @@ function Certificates() {
       link: "https://res.cloudinary.com/dfxr85udp/image/upload/v1773588144/Konark_26_Participation_Certificate_162_1_yaditk.pdf",
     },
     {
-      title: "Smart GJUS&T Hackathon 2025",
+      title: "GJUS&T Hackathon 2025",
       issuer: "PDUIIC/SIH25/PR/T37/222",
       date: "18 September 2025",
       link: "https://res.cloudinary.com/dfxr85udp/image/upload/v1773588151/Hackathon_certificate_iazzhy.pdf",
