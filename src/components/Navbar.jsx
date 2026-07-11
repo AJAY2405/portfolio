@@ -173,31 +173,31 @@ function Navbar() {
       {/* Desktop Social Icons */}
       <ul className='hidden md:flex gap-6 items-center text-gray-400'>
         
-        <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+        <a href="https://www.linkedin.com/in/ajay-sahani2411/" target="_blank" rel="noreferrer">
           <li className='text-xl hover:text-white hover:scale-110 transition'>
             <BsLinkedin />
           </li>
         </a>
 
-        <a href="https://x.com/" target="_blank" rel="noreferrer">
+        <a href="https://x.com/AJAYSAHANI97389" target="_blank" rel="noreferrer">
           <li className='text-xl hover:text-white hover:scale-110 transition'>
             <BsTwitter />
           </li>
         </a>
 
-        <a href="https://github.com/" target="_blank" rel="noreferrer">
+        <a href="https://github.com/AJAY2405" target="_blank" rel="noreferrer">
           <li className='text-xl hover:text-white hover:scale-110 transition'>
             <BsGithub />
           </li>
         </a>
 
-        <a href="https://leetcode.com/" target="_blank" rel="noreferrer">
+        <a href="https://leetcode.com/u/Ajay-Sahnai/" target="_blank" rel="noreferrer">
           <li className='text-xl hover:text-white hover:scale-110 transition'>
             <SiLeetcode />
           </li>
         </a>
 
-        <a href="https://geeksforgeeks.org/" target="_blank" rel="noreferrer">
+        <a href="https://www.geeksforgeeks.org/profile/ajaysahani?tab=activity" target="_blank" rel="noreferrer">
           <li className='text-xl hover:text-white hover:scale-110 transition'>
             <SiGeeksforgeeks />
           </li>
