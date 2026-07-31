@@ -243,6 +243,27 @@ import { motion } from "framer-motion";
 // ---------------- DATA ----------------
  const webDevProjects = [
   {
+  image: "/Images/food.png",
+  title: "Food Delivery Platform",
+  description:
+    "Developed a full-stack MERN Food Delivery Platform featuring Customer, Restaurant, and Rider dashboards with role-based authentication. Implemented JWT authentication, real-time order tracking using Socket.IO, Cloudinary image uploads, cart management, order management, and responsive UI for seamless food ordering and delivery.",
+  technologies: [
+    "MongoDB",
+    "Express.js",
+    "React",
+    "Node.js",
+    "Socket.IO",
+    "JWT",
+    "Geolocation API",
+    "openstreetmap",
+    "Cloudinary",
+    "Tailwind CSS"
+  ],
+  liveLink: "https://food-delivery-website-gules.vercel.app",
+  frontendGithub: "https://github.com/AJAY2405/Food-Delivery-Website",
+  backendGithub: "https://github.com/AJAY2405/Food-Delivery-Website",
+},
+  {
     image: "/Images/job.png",
     title: "Job Portal for Educators",
     description:
