@@ -257,7 +257,8 @@ import { motion } from "framer-motion";
     "Geolocation API",
     "openstreetmap",
     "Cloudinary",
-    "Tailwind CSS"
+    "Tailwind CSS",
+    "Webhooks"
   ],
   liveLink: "https://food-delivery-website-gules.vercel.app",
   frontendGithub: "https://github.com/AJAY2405/Food-Delivery-Website",

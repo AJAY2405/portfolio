@@ -44,6 +44,7 @@ import Contact from './components/Contact'
 import Certificates from './components/Certificates'
 import CanvasBackground from './components/CanvasBackground'
 import Footer from './components/Footer'
+import Experience from './components/Experience'
 
 function App() {
   return (
@@ -58,6 +59,7 @@ function App() {
         {/* Main Content */}
         <Navbar />
         <Hero />
+        <Experience/>
         <Tech />
         <Projects />
         <Certificates />

@@ -142,6 +142,18 @@ function Certificates() {
       date: "18 September 2025",
       link: "https://res.cloudinary.com/dfxr85udp/image/upload/v1773588151/Hackathon_certificate_iazzhy.pdf",
     },
+    {
+      title: "Career Management Essentials",
+      issuer: "IBM SkillsBuild",
+      date: "23 Aug 2026 (GMT)",
+      link: "https://res.cloudinary.com/dfxr85udp/image/upload/v1787831994/Screenshot_2026-08-24_001642_iza9xi.png",
+    },
+    {
+      title: "Exploratory Data Analysis",
+      issuer: "nasscom",
+      date: "26 Aug 2026",
+      link: "https://res.cloudinary.com/dfxr85udp/image/upload/v1787832059/AJAY_SAHANI_882780_1_odwn72.pdf",
+    },
   ];
 
   return (
@@ -204,3 +216,8 @@ function Certificates() {
 }
 
 export default Certificates;
+
+
+
+
+// https://res.cloudinary.com/dfxr85udp/image/upload/v1787831994/Screenshot_2026-08-24_001642_iza9xi.png

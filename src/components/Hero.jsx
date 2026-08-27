@@ -99,13 +99,6 @@
 
 // export default Hero;
 
-
-
-
-
-
-
-
 import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
@@ -133,7 +126,6 @@ function Hero() {
       className="flex min-h-screen w-full items-center justify-center px-6 md:px-16 lg:px-24"
     >
       <div className="flex flex-col items-center gap-8 text-center text-white max-w-[800px]">
-
         {/* Profile Image */}
         <motion.div
           initial={{ opacity: 0, y: -60 }}
@@ -151,13 +143,13 @@ function Hero() {
 
         {/* Name */}
         <motion.h1
-  initial={{ opacity: 0, y: 40 }}
-  animate={{ opacity: 1, y: 0 }}
-  transition={{ duration: 0.8 }}
-  className="text-4xl md:text-6xl font-semibold text-white"
->
-  AJAY SAHANI
-</motion.h1>
+          initial={{ opacity: 0, y: 40 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          className="text-4xl md:text-6xl font-semibold text-white"
+        >
+          AJAY SAHANI
+        </motion.h1>
 
         {/* Rotating Role */}
         <div className="h-[40px] md:h-[50px]">
@@ -177,41 +169,43 @@ function Hero() {
 
         {/* Description */}
         <motion.p
-  initial={{ opacity: 0 }}
-  animate={{ opacity: 1 }}
-  transition={{ delay: 0.3 }}
-  className="text-sm md:text-base text-gray-400 leading-relaxed"
->
-  I am a{" "}
-  <span className="text-white font-semibold">Full Stack Developer</span>{" "}
-  specializing in building scalable applications using{" "}
-  <span className="text-gray-200 font-semibold underline underline-offset-4 decoration-gray-500">
-    MERN Stack
-  </span>{" "}
-  (MongoDB, Express.js, React, Node.js). I develop{" "}
-  <span className="text-white font-semibold">REST APIs</span>,{" "}
-  <span className="text-white font-semibold">Authentication Systems</span>, and
-  modern UI with smooth user experience.
-</motion.p>
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.3 }}
+          className="text-sm md:text-base text-gray-400 leading-relaxed"
+        >
+          I am a{" "}
+          <span className="text-white font-semibold">Full Stack Developer</span>{" "}
+          specializing in building scalable applications using{" "}
+          <span className="text-gray-200 font-semibold underline underline-offset-4 decoration-gray-500">
+            MERN Stack
+          </span>{" "}
+          (MongoDB, Express.js, React, Node.js). I develop{" "}
+          <span className="text-white font-semibold">REST APIs</span>,{" "}
+          <span className="text-white font-semibold">
+            Authentication Systems
+          </span>
+          , and modern UI with smooth user experience.
+        </motion.p>
 
-<motion.p
-  initial={{ opacity: 0 }}
-  animate={{ opacity: 1 }}
-  transition={{ delay: 0.4 }}
-  className="text-sm md:text-base text-gray-400 leading-relaxed"
->
-  I also work in{" "}
-  <span className="text-gray-200 font-semibold underline underline-offset-4 decoration-gray-500">
-    Machine Learning
-  </span>{" "}
-  and{" "}
-  <span className="text-gray-200 font-semibold underline underline-offset-4 decoration-gray-500">
-    Data Analytics
-  </span>
-  . I enjoy analyzing data, discovering patterns, and building solutions using{" "}
-  <span className="text-white font-semibold">Python</span> and{" "}
-  <span className="text-white font-semibold">Power BI</span>.
-</motion.p>
+        <motion.p
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.4 }}
+          className="text-sm md:text-base text-gray-400 leading-relaxed"
+        >
+          I also work in{" "}
+          <span className="text-gray-200 font-semibold underline underline-offset-4 decoration-gray-500">
+            Machine Learning
+          </span>{" "}
+          and{" "}
+          <span className="text-gray-200 font-semibold underline underline-offset-4 decoration-gray-500">
+            Data Analytics
+          </span>
+          . I enjoy analyzing data, discovering patterns, and building solutions
+          using <span className="text-white font-semibold">Python</span> and{" "}
+          <span className="text-white font-semibold">Power BI</span>.
+        </motion.p>
 
         <motion.p
           initial={{ opacity: 0 }}
@@ -232,7 +226,7 @@ function Hero() {
           className="flex gap-4 mt-4"
         >
           <a
-            href="https://res.cloudinary.com/dfxr85udp/image/upload/v1776338851/Ajay_Sahani_10_gxzxox.pdf"
+            href="https://res.cloudinary.com/dfxr85udp/image/upload/v1787832588/Ajay_Sahani_8_heg1tm.pdf"
             download="Ajay_Sahani_Resume.pdf"
             className="px-6 py-3 rounded-full bg-white text-black font-medium
             hover:bg-gray-200 transition-all duration-300"
