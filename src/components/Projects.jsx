@@ -274,23 +274,30 @@ import { motion } from "framer-motion";
     frontendGithub: "https://github.com/AJAY2405/online-frontend",
     backendGithub: "https://github.com/AJAY2405/online_backend",
   },
-  {
-    image: "/Images/3.png",
-    title: "Coaching Management System",
-    description:
-      "Engineered a role-based MERN platform with Teacher and Student dashboards for test management and notes sharing. Implemented JWT authentication, RESTful APIs, and secure file handling with Cloudinary.",
-    technologies: [
-      "MongoDB",
-      "Express",
-      "React",
-      "Node.js",
-      "Tailwind",
-      "Cloudinary",
-    ],
-    liveLink: "https://exam-frontend-lilac.vercel.app/",
-    frontendGithub: "https://github.com/AJAY2405/Exam_Frontend",
-    backendGithub: "https://github.com/AJAY2405/Exam_Backend",
-  },
+  
+{
+  image: "/Images/3.png",
+  title: "Coaching Management System",
+  description:
+    "Developed a full-stack MERN-based coaching platform with role-based Teacher and Student dashboards for managing tests, notes, and academic activities. Implemented JWT authentication, RESTful APIs, and secure file uploads using Cloudinary. Integrated Generative AI using Groq API and LangChain to generate personalized tests and provide an AI-powered chatbot for student assistance. Implemented PDF-to-question extraction, contextual AI responses using student test history, and performance analytics with interactive charts to track student progress.",
+  technologies: [
+    "MongoDB",
+    "Express.js",
+    "React.js",
+    "Node.js",
+    "Tailwind CSS",
+    "JWT",
+    "Cloudinary",
+    "Groq API",
+    "LangChain",
+    "Generative AI",
+    "Chart.js"
+  ],
+  liveLink: "https://exam-frontend-lilac.vercel.app/",
+  frontendGithub: "https://github.com/AJAY2405/Coaching-Website",
+  backendGithub: "https://github.com/AJAY2405/Coaching-Website",
+},
+
   {
     image: "/Images/4.png",
     title: "Currency Converter",
